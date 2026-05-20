@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Class - Yunus</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>GitHub Class - Yunus</h1>
+
+      <nav>
+        <button onclick="showPage('home')">Home</button>
+        <button onclick="showPage('learn')">Learn</button>
+        <button onclick="showPage('about')">About</button>
+      </nav>
+    </header>
+
+    <!-- HOME PAGE -->
+    <section id="home" class="page active">
+      <div class="hero">
+        <h2>Learning GitHub with Yunus</h2>
+        <p>
+          A beginner-friendly class to understand GitHub and version control.
+        </p>
+        <button class="btn" onclick="startClass()">Join Class</button>
+      </div>
+    </section>
+
+    <!-- LEARN PAGE -->
+    <section id="learn" class="page">
+      <h2 class="title">What You Will Learn</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Git Basics</h3>
+          <p>Commits, repositories, and version control.</p>
+        </div>
+
+        <div class="card">
+          <h3>GitHub Setup</h3>
+          <p>Create repositories and manage projects.</p>
+        </div>
+
+        <div class="card">
+          <h3>Collaboration</h3>
+          <p>Work with other developers easily.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT PAGE -->
+    <section id="about" class="page">
+      <h2 class="title">About This Class</h2>
+
+      <p class="about-text">
+        This class is designed for beginners who want to understand GitHub, how
+        developers work together, and how real projects are managed.
+      </p>
+    </section>
+
+    <footer>© 2026 GitHub Class - Yunus</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
